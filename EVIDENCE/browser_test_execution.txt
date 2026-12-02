@@ -1,0 +1,7 @@
+Browser QA execution record
+Date: 2026-12-02
+Attempted environment: Playwright with system Chromium (headless)
+Browser binary: /usr/bin/chromium
+Outcome: NOT_TESTED — browser navigation was blocked by the managed runtime with ERR_BLOCKED_BY_ADMINISTRATOR for both file:// and localhost URLs. A direct headless Chromium screenshot attempt exited with code -6 because the GPU process could not initialize.
+No browser-render screenshots were produced. The supplied desktop_1440.png and mobile_375.png files are design references only, not test evidence.
+Action required: rerun six viewport checks in an unrestricted desktop browser or email rendering service before claiming rendered responsive PASS.

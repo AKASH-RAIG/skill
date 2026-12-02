@@ -1,0 +1,12 @@
+Static validation record
+Date: 2026-12-02
+HTML source: newsletter.html
+HTML byte count excluding image assets: 8,719 bytes (under 100 KB)
+Python HTMLParser: parsed successfully; no parser errors reported.
+Image references: 5/5 local image paths exist.
+CTA links: 4/4 href paths exist and resolve to local CTA_PAGES files.
+Embedded media queries: exactly 600px and 480px.
+External stylesheet references: none.
+JavaScript script tags: none.
+Image loading/rendering in a browser: NOT_TESTED (browser navigation blocked).
+Link click navigation in a browser: NOT_TESTED (browser navigation blocked); filesystem path resolution PASS.
